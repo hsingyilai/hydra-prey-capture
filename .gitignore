@@ -1,0 +1,14 @@
+# made by running the scripts
+SemiNetworkRetrained.mat
+SemiSampleRebuilt.mat
+SmartSample2.mat
+
+# MATLAB and system files
+*.asv
+*.m~
+*.mex*
+slprj/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
